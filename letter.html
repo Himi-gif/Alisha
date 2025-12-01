@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Letter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav id="mainNav">
+    <a href="index.html">Home</a>
+    <a href="letter.html">Letter</a>
+    <a href="gallery.html">Gallery</a>
+</nav>
+
+<div id="gateScreen" class="gate">
+    <div class="gate-box">
+        <h2>Do you want to open it? 💌</h2>
+        <p>Enter password:</p>
+        <input type="password" id="gatePass" placeholder="Password">
+        <button id="gateBtn">Open</button>
+        <p id="gateError" style="color:red; display:none;">Wrong password!</p>
+    </div>
+</div>
+
+
+
+<div class="letter-box">
+    <p id="typedText" style="font-size:18px; line-height:1.6; white-space:pre-wrap;"></p>
+
+     <audio id="bgMusic" autoplay loop>
+        <source src="Bawat-Piyesa.mp3" type="audio/mpeg">
+    </audio>
+
+    <button onclick="toggleMute()" 
+    style="position:fixed;bottom:16px;left:16px;font-size:28px;border:none;background:transparent;cursor:pointer;z-index:200;">
+        🔊
+    </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

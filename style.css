@@ -1,0 +1,150 @@
+ body {
+    margin: 0;
+    background: url("Alisha.png") no-repeat center center fixed;
+    background-size: cover;
+    font-family: "Poppins", sans-serif;
+    overflow-x: hidden;
+}
+
+#mainNav {
+    width: 100vw;
+    background: #ff69b4;  /* solid pink */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    box-sizing: border-box;
+}
+#mainNav a {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+}
+#mainNav a:hover {
+    background: #ff85c7;
+}
+
+
+
+
+.heart {
+    position: fixed;
+    top: -10px;
+    font-size: 20px;
+    color: #ff1493;
+    animation: fall 5s linear infinite;
+}
+
+@keyframes fall {
+    from { transform: translateY(-10px); opacity: 1; }
+    to { transform: translateY(100vh); opacity: 0; }
+}
+
+.home-container {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.letter-box {
+    width: 90%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+    background: url("bg.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+#typedText {
+    border-right: 3px solid hotpink;
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    50% { border-color: transparent; }
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+@media(max-width:600px){
+    nav a { font-size: 15px; margin: 0 7px; }
+}
+
+.Home_Img {
+  display: block;
+  margin: 0 auto;
+
+
+}
+/* Gate Screen */
+.gate {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 182, 193, 0.88); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(4px);
+    z-index: 999;
+}
+
+.gate-box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+.gate-box input {
+    width: 90%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid pink;
+    margin-bottom: 12px;
+}
+
+.gate-box button {
+    padding: 10px 20px;
+    background: hotpink;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.gate.hide {
+    animation: fadeOut 0.8s forwards;
+}
+
+@keyframes fadeOut {
+    to {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
